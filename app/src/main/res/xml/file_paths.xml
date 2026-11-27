@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="modulku_docs" path="modules/" />
+    <files-path name="modulku_notes" path="note_images/" />
+    <cache-path name="modulku_cache" path="." />
+</paths>

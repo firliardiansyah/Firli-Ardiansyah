@@ -1,0 +1,6 @@
+{
+  "name": "ModulKu",
+  "description": "Smart Academic Document Manager untuk mahasiswa dengan manajemen modul kuliah, catatan, tugas, mode offline Room, integrasi Supabase, dan AI Academic Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

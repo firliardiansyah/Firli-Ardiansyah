@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ModulKu</string>
+    <string name="app_tagline">Smart Academic Document Manager</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_modules">Modul</string>
+    <string name="nav_tasks">Tugas</string>
+    <string name="nav_ai">AI</string>
+    <string name="nav_profile">Profil</string>
+    <string name="cd_hero_banner">Ilustrasi manajemen modul akademik ModulKu</string>
+    <string name="cd_empty_state">Belum ada data akademik yang tersedia</string>
+    <string name="cd_app_logo">Logo ModulKu</string>
+</resources>
